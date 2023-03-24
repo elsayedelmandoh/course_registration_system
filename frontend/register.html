@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Registration System</title>
+</head>
+<style>
+  * {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+
+  header {
+    background-color: rgb(244, 248, 248);
+    /*HEADER COLOR */
+    width: 100%;
+    /*HEADER WIDTH */
+    position: fixed;
+    /*STABLE HEADER */
+    z-index: 999;
+    /*STABLE HEADER */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+  }
+
+  .logo {
+    text-decoration: none;
+    color: #008CBA;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1.8em;
+  }
+
+  /* link between about us and contact */
+  .navigation a {
+    text-decoration: none;
+    color: #008CBA;
+    font-weight: 500;
+    font-size: 1.2em;
+    padding-left: 30px;
+  }
+
+  /* color green on button */
+  .navigation a:hover {
+    color: #0150aa;
+  }
+
+  body {
+    font-family: Arial;
+  }
+
+  form {
+    border-top: 5px solid #f1f1f1;
+    border-bottom: 5px solid #f1f1f1;
+    border-left: 370px solid #f1f1f1;
+    border-right: 370px solid #f1f1f1;
+  }
+
+  hr {
+    border: 1px solid #f1f1f1;
+    margin-bottom: 25px;
+  }
+
+  .imgcontainer {
+    text-align: center;
+    margin: 12px 0 10px 0;
+  }
+
+  img.avatar {
+    width: 20%;
+    border-radius: 30%;
+  }
+
+  /* Add padding to container elements */
+  .container {
+    padding: 16px;
+  }
+
+  /* Full-width input fields */
+  input[type=text],
+  input[type=password] {
+    width: 100%;
+    /* elly odam placeholder */
+    padding: 5px;
+    margin: 5px 0;
+    display: inline-block;
+    border: none;
+    background: #f1f1f1;
+    /* a5er elfields */
+    box-sizing: border-box;
+  }
+
+  /* Set a style for all buttons */
+  button {
+    background-color: #008CBA;
+    color: white;
+    padding: 10px 10px;
+    margin: 3px 150px 3px;
+    border: none;
+    width: 50%;
+  }
+
+  .top-row>div {
+    float: left;
+    width: 48%;
+    margin-right: 4%;
+  }
+
+  .top-row>div:last-child {
+    margin: 0;
+  }
+</style>
+
+<body>
+  <header>
+    <a href="#" class="logo"> CRS</a>
+
+    <abc class="navigation">
+      <a href="aboutus.html">About us</a>
+      <!-- <a href="LINK">Contact</a> -->
+      <a href="login.html">Login</a>
+    </abc>
+
+  </header> <br> <br>
+
+  <form>
+    <div class="imgcontainer">
+      <h1>Sign Up</h1>
+      <hr or>
+      <img src="img/register.png" alt="Hello" class="avatar">
+    </div>
+
+    <div class="container">
+      <div class="top-row">
+        <!-- right -->
+        <div>
+          <label><b>First Name</b></label>
+          <input type="text" name="fname" id="fname" required />
+        </div>
+        <!-- left -->
+        <div>
+          <label><b>Last Name:</b></label>
+          <input type="text" name="lname" id="lname" required />
+        </div>
+      </div>
+
+      <div class="top-row">
+        <!-- right -->
+        <div>
+          <label for="country_code"><b>Country code:</b></label>
+          <input type="text" id="country_code" name="country_code" placeholder="eg" pattern="[A-Za-z]{2}" maxlength="2"
+            required>
+        </div>
+        <!-- left -->
+        <div>
+          <label for="phone"><b>Enter a phone number</b></label><br><br>
+          <input type="tel" id="phone" name="phone" placeholder="12345678" pattern="[0-9]" maxlength="8"
+            required><br><br>
+        </div>
+      </div>
+
+      <div class="top-row">
+        <!-- right -->
+        <div>
+          <label for="email"><b>Email</b></label>
+          <input type="text" placeholder="el_sayed7@gmail.domain" name="email"
+            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+        </div>
+        <!-- left -->
+        <div>
+          <label for="department"><b>Department</b></label>
+          <input type="text" placeholder="Artificial Intelligence" name="department" required>
+        </div>
+      </div>
+
+      <div class="top-row">
+        <!-- right -->
+        <div>
+          <label for="psw"><b>Password</b></label>
+          <input type="password" placeholder="Eight or more characters" name="psw" pattern=".{8,}" maxlength="32"
+            required>
+        </div>
+        <!-- left -->
+        <div>
+          <label for="psw-repeat"><b>Repeat Password</b></label>
+          <input type="password" placeholder="Eight or more characters" name="psw-repeat" pattern=".{8,}" maxlength="32"
+            required>
+        </div>
+      </div>
+
+      <label><b>Gender : </b></label>
+      <input type="radio" name="gender" id="male" value="male" checked>
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="female" value="female">
+      <label for="female">Female</label> <br><br>
+
+      <label><b>Register as : </b></label>
+      <input type="radio" name="registeras" id="admin" value="admin" checked>
+      <label for="admin">Admin</label>
+      <input type="radio" name="registeras" id="student" value="student">
+      <label for="student">Student</label> <br><br>
+
+      <!-- Same name to select one label -->
+      <!-- Checked for default value  -->
+      <!-- <label><b>Register as : </b></label>
+      <input name="rad1" type="radio" value="user" checked> 
+      <label for="female">User</label>
+      <input name="rad1" type="radio" value="admin">
+      <label for="male">Admin</label> <br> <br> -->
+
+      <label>
+        <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me <br>
+        <button type="submit" onclick="document.location='welcome.html'">Sign Up</button>
+      </label>
+
+
+      </la>
+  </form>
+
+</body>
+
+</html>

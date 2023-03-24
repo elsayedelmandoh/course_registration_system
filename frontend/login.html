@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course Registration System</title>
+</head>
+<style>
+    * {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    header {
+        background-color: rgb(241, 247, 242);
+        /*HEADER COLOR */
+        width: 100%;
+        /*HEADER WIDTH */
+        position: fixed;
+        /*STABLE HEADER */
+        z-index: 999;
+        /*STABLE HEADER */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 200px;
+    }
+
+    .logo {
+        text-decoration: none;
+        color: #008CBA;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 1.8em;
+    }
+
+    /* link between about us and contact */
+    .navigation a {
+        text-decoration: none;
+        color: #008CBA;
+        font-weight: 500;
+        font-size: 1.2em;
+        padding-left: 30px;
+    }
+
+    /* color green on button */
+    .navigation a:hover {
+        color: #0150aa;
+    }
+
+    body {
+        font-family: Arial;
+    }
+
+    form {
+        border-top: 5px solid #f1f1f1;
+        border-bottom: 40px solid #f1f1f1;
+        border-left: 250px solid #f1f1f1;
+        border-right: 250px solid #f1f1f1;
+    }
+
+    hr {
+        border: 1px solid #f1f1f1;
+        margin-bottom: 25px;
+    }
+
+    .imgcontainer {
+        text-align: center;
+        margin: 20px 0 10px 0;
+    }
+
+    img.avatar {
+        width: 30%;
+        border-radius: 40%;
+    }
+
+    .container {
+        padding: 16px;
+    }
+
+    input[type=text],
+    input[type=password] {
+        width: 50%;
+        /* elly odam placeholder */
+        padding: 10px;
+        margin: 8px 0;
+        display: inline-block;
+        border: none;
+        background: #f1f1f1;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: #008CBA;
+        color: white;
+        padding: 14px 20px;
+        margin: 3px 200px 3px;
+        border: none;
+        width: 50%;
+    }
+
+    /* Forgot password */
+    span.psw {
+        float: right;
+    }
+</style>
+
+<body>
+    <header>
+        <a href="#" class="logo"> CRS</a>
+        <abc class="navigation">
+            <a href="aboutus.html">About us</a>
+            <!-- <a href="LINK">Contact</a> -->
+            <a href="register.html">Register</a>
+        </abc>
+    </header> <br> <br>
+    <div>
+        <form>
+            <div class="imgcontainer">
+                <h1>Login Form</h1>
+                <hr>
+                <img src="img/login.png" alt="Hello" class="avatar">
+            </div>
+            <div class="container">
+                <label for="uname"><b>Username</b></label>
+                <input type="text" placeholder="Enter Username" name="uname" required><br>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required><br>
+
+                <input type="checkbox" checked="checked" name="remember"> Remember me
+                <span class="psw"><a href="#"> Forgot password ?</a></span> <br>
+                <button type="submit" onclick="document.location='welcome.html'">Login</button> <br>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

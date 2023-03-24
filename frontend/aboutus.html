@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course Registration System</title>
+</head>
+<style>
+    * {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    header {
+        background-color: #f1f1f1;
+        /*HEADER COLOR */
+        width: 100%;
+        /*HEADER WIDTH */
+        position: fixed;
+        /*STABLE HEADER */
+        z-index: 999;
+        /*STABLE HEADER */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 200px;
+    }
+
+    .logo {
+        text-decoration: none;
+        color: #008CBA;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 1.8em;
+    }
+
+    /* link between about us and contact */
+    .navigation a {
+        text-decoration: none;
+        color: #008CBA;
+        font-weight: 500;
+        font-size: 1.2em;
+        padding-left: 30px;
+    }
+
+    /* color green on button */
+    .navigation a:hover {
+        color: #0150aa;
+    }
+
+    /* postion Words in center of background */
+    section {
+        padding: 100px 90px
+    }
+
+    .main {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(Img/aboutus.jpg) no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .main h2 {
+        color: white;
+        font-size: 1.6em;
+        font-weight: 500;
+
+    }
+
+    .main h2 span {
+        display: inline-block;
+        margin-top: 10px;
+        color: darkseagreen;
+        font-size: 2.4em;
+        font-weight: 700;
+    }
+
+    .main h3 {
+        color: rgb(234, 234, 234);
+        font-size: 1.6em;
+        font-weight: 500;
+        letter-spacing: 1px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+
+    p {
+        color: rgb(234, 234, 234);
+        font-size: 1.2em;
+        font-weight: 500;
+        letter-spacing: 1px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+</style>
+
+<body>
+    <header>
+        <a href="#" class="logo"> CRS</a>
+        <abc class="navigation">
+            <a href="home2.html">Home</a>
+            <!-- <a href="LINK">Contact</a> -->
+            <!-- <a href="login.html">Logout</a> -->
+        </abc>
+    </header> <br> <br>
+
+    <!-- <img src="Img/aboutus.jpg" alt="About Us"> -->
+    <section class="main">
+        <div>
+            <h2>Welcome to our<br><span>Course Registration System</span></h2>
+            <h3>Learn without limits</h3>
+            <p>
+                • A course management registration system to manage regular tasks such as student, enrolment,
+                admissions,<br>registration for courses after make payment, taking Providing this information to
+                thousands
+                of students,<br>and that too correctly is a huge task if done manually.<br>
+                • This system is much quicker, efficient and the only force used is the clicking
+                of a mouse button.<br>
+                • The aim of implementing the course Management System is to learn without limits.<br>
+                • The scope of this project is to develop a tool for students that will work with a database.<br>
+            </p>
+        </div>
+    </section>
+</body>
+
+</html>

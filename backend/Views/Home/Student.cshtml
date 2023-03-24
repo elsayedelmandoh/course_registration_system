@@ -1,0 +1,76 @@
+﻿
+
+@{
+    ViewBag.Title = "Student";
+}
+
+<style>
+    * {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+    .sidenav {
+        background-color: #f1f1f1;
+        height: 100%;
+    }
+
+</style>
+
+<body>
+    <div class="container-fluid">
+        <div class="row content">
+            <div class="col-sm-3 sidenav" style='height:900px;'>
+                <h2>Course Registration</h2>
+                <ul class="nav nav-pills nav-stacked">
+                    <li class="active"><a href="welcome.html">Home</a></li>
+                    <li><a href="~/html/enroll.html">Enroll Course</a></li>
+                    <li><a href="~/html/drop.html">Drop Course</a></li>
+                    <li><a href="~/html/enrolled.html">Enrolled Courses</a></li>
+                    <li><a href="~/html/cart.html">Course Cart</a></li>
+                    <li><a href="~/html/updateprofile.html">Update Profile</a></li>
+                </ul><br>
+            </div>
+
+            <div class="col-sm-9" style="background-color:white">
+                <br>
+                <br>
+                <div class='container' style='width:100%; '>
+                    <table id='theTable' class='display'>
+                        <thead>
+                            <tr>
+                                <th class='col-5'>Course Id</th>
+                                <th class='col-5'>Course Name</th>
+                                <th class='col-5'>Description</th>
+                                <th class='col-5'>Status</th>
+                                <th class='col-5'>Price</th>
+                            </tr>
+                        </thead>
+                    </table>
+                </div>
+
+                <br><br>
+            </div>
+        </div>
+    </div>
+
+    <script  type="text/javascript">
+        $(document).ready(function () {
+            $('#theTable').dataTable({
+                "ajax": {
+                    url: 'welcome.php'
+                },
+                "columns": [
+                    { "data": "id" },
+                    { "data": "name" },
+                    { "data": "descr" },
+                    { "data": "term" },
+                    { "data": "status" }
+                ],
+            });
+        });
+   
+    </script>
+</body>

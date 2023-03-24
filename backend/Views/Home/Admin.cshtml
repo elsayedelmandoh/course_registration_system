@@ -1,0 +1,102 @@
+﻿
+@{
+    ViewBag.Title = "Admin";
+}
+
+<h2>Admin</h2>
+<style>
+    * {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    section {
+        padding: 100px 200px
+    }
+
+    .main {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(/img/home.jpg) no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+        .main h2 {
+            color: white;
+            font-size: 1.6em;
+            font-weight: 500;
+        }
+
+            .main h2 span {
+                display: inline-block;
+                margin-top: 10px;
+                color: darkseagreen;
+                font-size: 2.4em;
+                font-weight: 700;
+            }
+
+
+
+
+    .log-btn {
+        text-decoration: none;
+        color: rgb(234, 234, 234);
+        background-color: #9e7f697a;
+        text-decoration: none;
+        font-size: 1.1em;
+        font-weight: 600;
+        display: inline-block;
+        padding: 0.9375em 2.1875em;
+        letter-spacing: 1px;
+        border-radius: 15px;
+        transition: 0.7s ease;
+        border-style: groove;
+    }
+
+    .reg-btn {
+        text-decoration: none;
+        color: rgb(234, 234, 234);
+        text-decoration: none;
+        font-size: 1.1em;
+        font-weight: 600;
+        display: inline-block;
+        padding: 0.9375em 2.1875em;
+        letter-spacing: 1px;
+        border-radius: 15px;
+        transition: 0.7s ease;
+        border-style: groove;
+    }
+
+    /* color green on button */
+    .log-btn:hover {
+        background-color: seagreen;
+        transform: scale(1.1);
+    }
+
+    .reg-btn:hover {
+        background-color: seagreen;
+        transform: scale(1.1);
+    }
+</style>
+
+
+<body>
+
+    <section class="main">
+        <div>
+            <h2>Welcome <br><span>choose who want to modify</span></h2>
+
+
+            <a href="https://localhost:44359/Cours" class="log-btn"> Courses</a>
+            <a href="https://localhost:44359/Users" class="reg-btn"> Users</a>
+
+
+        </div>
+    </section>
+</body>

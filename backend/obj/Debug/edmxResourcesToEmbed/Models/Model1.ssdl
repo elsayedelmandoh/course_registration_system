@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="RegistrationModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Courses">
+    <Key>
+      <PropertyRef Name="course_id" />
+    </Key>
+    <Property Name="course_name" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="course_id" Type="int" Nullable="false" />
+    <Property Name="course_credit" Type="int" Nullable="false" />
+    <Property Name="user_id" Type="int" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6013: The table/view 'Registration.dbo.Manage' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
+        <EntityType Name="Manage">
+          <Property Name="user_id" Type="int" />
+          <Property Name="course_id" Type="int" />
+        </EntityType>-->
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="user_id" />
+    </Key>
+    <Property Name="user_name" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="user_id" Type="int" Nullable="false" />
+    <Property Name="user_phone" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="user_level" Type="varchar" MaxLength="20" />
+    <Property Name="user_type_id" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="user_password" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="user_email" Type="varchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+error 6004: The table 'Registration.dbo.Manage' is referenced by a relationship, but cannot be found.
+        <Association Name="Courses_Manage_fk" />-->
+  <Association Name="Users_Courses_fk">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Courses" Type="Self.Courses" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="user_id" />
+      </Principal>
+      <Dependent Role="Courses">
+        <PropertyRef Name="user_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <!--Errors Found During Generation:
+error 6004: The table 'Registration.dbo.Manage' is referenced by a relationship, but cannot be found.
+        <Association Name="Users_Manage_fk" />-->
+  <EntityContainer Name="RegistrationModelStoreContainer">
+    <EntitySet Name="Courses" EntityType="Self.Courses" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="Users_Courses_fk" Association="Self.Users_Courses_fk">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Courses" EntitySet="Courses" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

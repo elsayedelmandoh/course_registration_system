@@ -1,0 +1,80 @@
+﻿@{
+    ViewBag.Title = "Contact";
+}
+@*<h2>@ViewBag.Title.</h2>
+<h3>@ViewBag.Message</h3>*@
+
+<style>
+    * {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+    section {
+        padding: 100px 90px
+    }
+
+    .main {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(/img/aboutus.jpg) no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+        .main h2 {
+            color: white;
+            font-size: 1.6em;
+            font-weight: 500;
+        }
+
+            .main h2 span {
+                display: inline-block;
+                margin-top: 10px;
+                color: darkseagreen;
+                font-size: 2.4em;
+                font-weight: 700;
+            }
+
+        .main h3 {
+            color: rgb(234, 234, 234);
+            font-size: 1.6em;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+    p {
+        color: rgb(234, 234, 234);
+        font-size: 1.2em;
+        font-weight: 500;
+        letter-spacing: 1px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+    
+</style>
+
+<body>
+    <section class="main">
+        <div>
+            <h2>Welcome to our<br><span>Course Registration System</span></h2>
+            <h3>Contact Us</h3>
+            <p>
+                call or send an E-mail
+            </p>
+
+            <div class="share">
+                <a href="#" class="fab fa-facebook-f"></a>
+                <a href="#" class="fab fa-twitter"></a>
+                <a href="#" class="fab fa-instagram"></a>
+                <a href="#" class="fab fa-linkedin"></a>
+            </div>
+        </div>
+    </section>
+</body>
